@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  color: #332a25;
+  background: #f3eee7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f3eee7;
+  color: #332a25;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: #b89563;
+  color: #ffffff;
+}
+
+/* Luxury scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #eee7dd;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b89563;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8f7048;
+}
+
+/* Luxury utility classes */
+
+.luxury-heading {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #2b211c;
+}
+
+.gold-text {
+  color: #b89563;
+}
+
+.mocha-bg {
+  background-color: #2b211c;
+}
+
+.ivory-bg {
+  background-color: #f3eee7;
+}
+
+.gold-border {
+  border-color: #b89563;
+}
